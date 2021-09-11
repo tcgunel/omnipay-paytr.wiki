@@ -12,9 +12,11 @@ $gateway->setMerchantKey("--------------");
 $gateway->setMerchantSalt("---------------");
 
 $gateway->setTestMode(true);
+```
 
 # 3D Secure Payment (3D Secure ile Ödeme)
 
+```php
 $options = [
   "transactionId": "6123ad8ba9cb76123ad8ba9cb9",
   "amount": 12.34,
@@ -53,9 +55,11 @@ $options = [
   "returnUrl": "https://paytrtest.com/omnipay/paytr/usage/payment-success.php",
   "cancelUrl": "https://paytrtest.com/omnipay/paytr/usage/payment-failure.php"
 ];
+```
 
 # Without 3D Secure Payment (3D Secure Olmadan Ödeme)
 
+```php
 $options = [
   "transactionId": "6123ad8ba9cb76123ad8ba9cb9",
   "amount": 12.34,
@@ -94,9 +98,11 @@ $options = [
   "returnUrl": "https://paytrtest.com/omnipay/paytr/usage/payment-success.php",
   "cancelUrl": "https://paytrtest.com/omnipay/paytr/usage/payment-failure.php"
 ];
+```
 
 # Purchase with Stored Card (Kayıt Kart ile Ödeme Yap)
 
+```php
 $options = [
   "cardReference": "9f0fcc05d021744e3d9df5ad1dccbba0111c2030244439ec58eac8c841d1bfcb",
   "userReference": "f2cc71216eb234f0e27450ed6cf3d5e4f9478d3d55b015488fae40187456dea1",
@@ -115,9 +121,11 @@ $options = [
   "returnUrl": "https://iparatest.com/omnipay/paytr/usage/payment-success.php",
   "cancelUrl": "https://iparatest.com/omnipay/paytr/usage/payment-failure.php",
 ];
+```
 
 # Store Card with Payment (Ödeme Yaparken Kart Kaydet)
 
+```php
 $options = [
   "storeCard": "1", // Save card command.
   // Optional value. 
