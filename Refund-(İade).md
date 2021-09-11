@@ -14,8 +14,8 @@ $gateway->setMerchantSalt("---------------");
 $gateway->setTestMode(true);
 
 $options = [
-    "transactionId": "613b78f5b6cc3",
-    "amount": "13.34"
+    "transactionId" => "613b78f5b6cc3",
+    "amount" => "13.34"
 ];
 
 /** @var \Omnipay\Paytr\Message\RefundResponse $response */
