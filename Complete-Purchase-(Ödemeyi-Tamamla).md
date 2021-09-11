@@ -6,7 +6,7 @@ This method will be used in your callback url page. Callback URL is set on your 
 
 If everything goes well, getMessage() method will return "OK" and Paytr will process the amount from customer to you. 
 
-DO NOT PRINT ANYTHING ELSE OTHER THAN ```php$response->getMessage()``` ON THIS PAGE.
+DO NOT PRINT ANYTHING ELSE OTHER THAN ```php $response->getMessage()``` ON THIS PAGE.
 
 ```php
 $gateway = \Omnipay\Omnipay::create("Paytr");
