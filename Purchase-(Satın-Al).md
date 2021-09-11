@@ -1,5 +1,3 @@
-<?php
-
 Create Paytr Gateway, set your merchant id, key and salt. You can get them from your Paytr panel.
 
 Build your options, send with the method. getData method will return an object with all possible values.
